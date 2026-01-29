@@ -1,2 +1,8 @@
 # counter-app
-simple counter app using html css js
+A simple counter web application built using HTML, CSS, and JavaScript.
+
+## Features
+- Increase counter
+- Decrease counter
+- Centered layout
+- Rounded buttons
