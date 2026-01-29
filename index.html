@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<head>
+    <title>counter app</title>
+
+    <style>
+        body {
+            display: flex; 
+            flex-direction: column;  
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: darkseagreen;
+            height : 100vh;
+        }
+        button {
+            background-color: darkgreen;
+            color: rgb(244, 242, 242);
+            font-size: medium;
+            padding: 10px 20px;
+            border-radius: 50px;
+            margin: 5px;
+        }
+        p {
+            font-size: xx-large;
+        }
+        h1 {
+            font-size: xxx-large;
+        }
+    </style>
+</head>
+<body>
+    <h1>Counter App</h1>
+    <p>
+        count : <span id="data" >0</span>
+    </p>
+    <button onclick="handleIncr()">Increase</button>
+    <button onclick="handleDecr()">Decrease</button>
+    <script>
+        const ele = document.getElementById("data");
+        function handleIncr() {
+            let value = parseInt(ele.innerText);
+            value++;
+            ele.innerText = value;
+        }
+         function handleDecr() {
+            let value = parseInt(ele.innerText);
+            value--;
+            ele.innerText = value;
+        }
+    </script>
+</body>
